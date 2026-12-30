@@ -1,5 +1,12 @@
 <h1 align="center"><img src="brand/readme-header.png" alt="Blink Live Events" width="720"></h1>
 
+> **This is a fork** of [CoreyHayward/ha-blink-live-events](https://github.com/CoreyHayward/ha-blink-live-events) that adds per-camera devices.
+>
+> - A camera is offered as a discovered device after its first push. Add or ignore it.
+> - Each added camera gets a motion event and a motion binary sensor (off after 15 seconds). Doorbells also get doorbell entities after the first press is seen.
+> - To install the integration from this fork, add `https://github.com/hoogiesngrinderz/ha-blink-live-events-individual-discovery` as a custom **Integration** repository under **Settings → Marketplace**, instead of the original in step 1 below.
+> - The receiver is unchanged.
+
 Receive Blink doorbell presses and camera motion in Home Assistant over Blink's cloud push channel. Events are forwarded as soon as Blink sends them, so automations do not wait for the polling cycle used by Home Assistant's [official Blink integration](https://www.home-assistant.io/integrations/blink/) or for a clip to finish. A Home Assistant custom integration exposes native event entities and a general event-bus event, so you can decide what automations or integrations to build.
 
 This is a community reverse-engineered project, not an official Blink, Amazon, Google, or Home Assistant product. Blink can change its app and cloud API without notice.
